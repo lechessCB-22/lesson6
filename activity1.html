@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <h1>My Doctor Appointment</h1>
+        <p>please fill out this form</p>
+        <hr>
+        <form>
+            <fieldset>
+                <legend>Personal info</legend>
+                <label>Name</label>
+                <input type="text" placeholder="Enter full name">
+                <br><br>
+                <label>Password</label>
+                <input type="password" placeholder="Enter your password">
+                <br><br>
+                <label>Date</label>
+                <input type="date">
+            </fieldset>
+            <fieldset>
+                <legend>Your visit</legend>
+                <label>Choose your doctor</label>
+                <br>
+                <select>
+                    <option value="">Choose your doctor</option>
+                    <option value="dr. rey">dr. Rey</option>
+                    <option value="dr. Gabe">dr. Gabe</option>
+                    <option value="dr. Bob">dr. Bob</option>
+                </select>
+                <br><br>
+                <strong>Severity:</strong>
+                <br>
+                <label>Very Minnor</label>
+                <input type="radio" name="Severity">
+                <br>
+                <label>Minnor</label>
+                <input type="radio" name="Severity">
+                <br>
+                <Label>Major</Label>
+                <input type="radio" name="Severity">
+                <br>
+                <Label>Severe</Label>
+                <input type="radio" name="Severity">
+                <br><br>
+                <label><b>note for the doctor</b></label><br>
+                <textarea rows="3" cols="35" placeholder="eg: my hand broken"></textarea>
+            </fieldset>
+            <fieldset>
+                <legend>Prefered date</legend>
+                <input type="checkbox" name="sun">Sunday
+                <br>
+                <input type="checkbox" name="mon">Monday
+                <br>
+                <input type="checkbox" name="tues">Tuesday
+                <br>
+                <input type="checkbox" name="wed">Wednesday
+                <br>
+            </fieldset>
+            <hr>
+            <input type="submit">
+            <input type="reset">
+        </form>
+    </body>
+</html>
